@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Happy 4th Anniversary, Priti Didi & Parth Jiju ❤️</title>
+  <meta name="description" content="A little 3D surprise for Priti Didi & Parth Jiju on their 4th wedding anniversary — 9 December." />
+  <meta property="og:title" content="Happy 4th Anniversary, Priti Didi & Parth Jiju ❤️" />
+  <meta property="og:description" content="Tap to open your surprise 💌" />
+  <meta property="og:image" content="assets/photo.jpg" />
+  <meta name="theme-color" content="#16040b" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body class="locked">
+  <canvas id="scene"></canvas>
+
+  <!-- Intro: sealed envelope -->
+  <div id="intro">
+    <div class="intro-inner">
+      <p class="intro-hindi">शुभ विवाह वर्षगाँठ</p>
+      <p class="intro-for">A little surprise for</p>
+      <h2 class="intro-names">Priti Didi &amp; Parth Jiju</h2>
+      <button id="envelope" class="envelope" aria-label="Open the surprise" disabled>
+        <span class="env-back"></span>
+        <span class="env-letter"><span>Happy<br />Anniversary</span></span>
+        <span class="env-front"></span>
+        <span class="env-flap"></span>
+        <span class="env-seal">P<i>♥</i>P</span>
+      </button>
+      <p id="tap-hint" class="tap-hint">Loading the magic…</p>
+    </div>
+  </div>
+
+  <!-- Scroll story -->
+  <main id="story">
+    <section class="panel hero" data-i="0">
+      <div class="card top">
+        <p class="eyebrow">9 December · 2022 → 2026</p>
+        <h1>Happy <span class="num">4<sup>th</sup></span> Anniversary</h1>
+        <p class="names">Priti Didi &amp; Parth Jiju</p>
+      </div>
+      <div class="scroll-hint"><span></span>Scroll</div>
+    </section>
+
+    <section class="panel" data-i="1">
+      <div class="card bottom">
+        <p class="eyebrow">9 · 12 · 2022</p>
+        <p class="line">Four years ago, under a night sky full of stars,</p>
+        <p class="line em">two smiles became one story.</p>
+      </div>
+    </section>
+
+    <section class="panel" data-i="2">
+      <div class="card bottom">
+        <p class="line">Every star in this sky is a little piece of that day —</p>
+        <p class="line em">and together they still make one heart.</p>
+      </div>
+    </section>
+
+    <section class="panel" data-i="3">
+      <div class="card bottom side-l">
+        <p class="eyebrow">Year One · 2023</p>
+        <h3>Learning each other</h3>
+        <p class="line">New home, new habits, new inside jokes — and a promise that only grew stronger.</p>
+      </div>
+    </section>
+
+    <section class="panel" data-i="4">
+      <div class="card bottom side-r">
+        <p class="eyebrow">Year Two · 2024</p>
+        <h3>Growing together</h3>
+        <p class="line">Through busy days and quiet nights, always on the same team.</p>
+      </div>
+    </section>
+
+    <section class="panel" data-i="5">
+      <div class="card bottom side-l">
+        <p class="eyebrow">Year Three · 2025</p>
+        <h3>Stronger every day</h3>
+        <p class="line">Hand in hand through every up and down — exactly like in this photo.</p>
+      </div>
+    </section>
+
+    <section class="panel" data-i="6">
+      <div class="card bottom side-r">
+        <p class="eyebrow">Year Four · 2026</p>
+        <h3>Still smiling like that day</h3>
+        <p class="line">Four years later, the way you look at each other hasn't changed one bit.</p>
+      </div>
+    </section>
+
+    <section class="panel" data-i="7">
+      <div class="card top">
+        <p class="eyebrow">Forever &amp; always</p>
+        <h1 class="script-big">Priti <span class="amp">&amp;</span> Parth</h1>
+      </div>
+    </section>
+
+    <section class="panel finale" data-i="8">
+      <div class="card letter">
+        <p class="eyebrow">A note for you both</p>
+        <p class="salutation">Dear Didi &amp; Jiju,</p>
+        <p>Four years ago you held hands and promised forever — and every single day since, you've shown all of us what that word really means.</p>
+        <p>Didi, the smile you had on that day is still the brightest one in our family album. Jiju, thank you for keeping it there, every day.</p>
+        <p class="hinglish">Bas aise hi hamesha hanste raho, thoda ladte raho, phir manate raho — aur ek-doosre ka haath kabhi mat chhodna.</p>
+        <p class="wish-line">Happy 4th Anniversary! ❤️</p>
+        <p class="sign">— With all my love, Rudraksh</p>
+        <button id="wish" class="wish-btn">🪔 Light a diya &amp; make a wish</button>
+        <p id="wish-msg" class="wish-msg">Your wish is on its way to the stars ✨<br />Here's to forever, and many more anniversaries!</p>
+      </div>
+      <p class="finale-end">Here's to forever ❤️</p>
+    </section>
+  </main>
+
+  <button id="music" class="music-btn" aria-label="Toggle music" title="Music on/off">
+    <span class="bars"><i></i><i></i><i></i><i></i></span>
+  </button>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
