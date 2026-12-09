@@ -386,3 +386,28 @@ h3 {
 @media (prefers-reduced-motion: reduce) {
   .envelope, .tap-hint, .wish-btn, .bars i { animation: none; }
 }
+
+/* ---------- "from Rudraksh & Family" ---------- */
+.from {
+  margin-top: 18px;
+  font-size: 15px;
+  font-style: italic;
+  letter-spacing: 0.06em;
+  color: var(--cream);
+  opacity: 0.7;
+}
+.sign small {
+  font-size: 0.85em;
+  color: var(--gold);
+  letter-spacing: 0.04em;
+}
+.finale-end small {
+  display: block;
+  margin-top: 4px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  color: var(--cream);
+  opacity: 0.8;
+}
